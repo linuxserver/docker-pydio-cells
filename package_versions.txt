@@ -535,7 +535,7 @@ k8s.io/utils                                                                  v0
 libapk                                                                        3.0.9-r0                                   apk          
 libattr                                                                       2.5.2-r2                                   apk          
 libbsd                                                                        0.12.2-r0                                  apk          
-libcrypto3                                                                    3.5.9-r1                                   apk          
+libcrypto3                                                                    3.5.10-r0                                  apk          
 libcurl                                                                       8.23.0-r0                                  apk          
 libidn2                                                                       2.3.8-r0                                   apk          
 libintl                                                                       1.0-r0                                     apk          
@@ -543,7 +543,7 @@ libmd                                                                         1.
 libncursesw                                                                   6.6_p20260516-r0                           apk          
 libproc2                                                                      4.0.6-r0                                   apk          
 libpsl                                                                        0.21.5-r3                                  apk          
-libssl3                                                                       3.5.9-r1                                   apk          
+libssl3                                                                       3.5.10-r0                                  apk          
 libunistring                                                                  1.4.2-r0                                   apk          
 linux-pam                                                                     1.7.1-r2                                   apk          
 modernc.org/libc                                                              v1.70.0                                    go-module    
@@ -556,11 +556,11 @@ ncurses-terminfo-base                                                         6.
 netcat-openbsd                                                                1.234.1-r0                                 apk          
 nghttp2-libs                                                                  1.70.0-r0                                  apk          
 oniguruma                                                                     6.9.10-r0                                  apk          
-openssl                                                                       3.5.9-r1                                   apk          
+openssl                                                                       3.5.10-r0                                  apk          
 procps-ng                                                                     4.0.6-r0                                   apk          
 readline                                                                      8.3.3-r1                                   apk          
 scanelf                                                                       1.3.9-r1                                   apk          
-shadow                                                                        4.18.0-r1                                  apk          
+shadow                                                                        4.20.4-r0                                  apk          
 sigs.k8s.io/json                                                              v0.0.0-20250730193827-2d320260d730         go-module    
 sigs.k8s.io/randfill                                                          v1.0.0                                     go-module    
 sigs.k8s.io/structured-merge-diff/v6                                          v6.3.2-0.20260122202528-d9cc6641c482       go-module    
@@ -571,4 +571,4 @@ stdlib                                                                        go
 tzdata                                                                        2026f-r0                                   apk          
 utmps-libs                                                                    0.1.3.3-r0                                 apk          
 zlib                                                                          1.4-r0                                     apk          
-zstd-libs                                                                     1.5.7-r2                                   apk          
+zstd-libs                                                                     1.6.0-r1                                   apk          
